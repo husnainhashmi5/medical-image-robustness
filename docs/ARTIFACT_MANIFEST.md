@@ -6,6 +6,7 @@ This manifest lists every preserved research artefact from the inspected project
 |---|---|---|---:|---|
 | `notebooks/medical_image_robustness.ipynb` | Notebook | Full executed project notebook; inspected but not executed. | 6821991 | `7e1a7fa2118a439a0dac4e47e275e1dfe6a2545abc1dc0561788f2cc26823576` |
 | `reports/final_research_summary.md` | Report | Notebook-derived narrative summary with repository-review qualifications; numerical values unchanged. | 5693 | `c289ec07c6ed41e41cf991224cf8f74518e63f6279b78f5a3bd3ec7589cdf892` |
+| `reports/Hafiz_Muhammad_Husnain_Shah_Final_Academic_Research_Report.pdf` | Final academic report | Professor-facing formatted report containing the verified study methodology, results, discussion, limitations, and transparency statements. | 1391984 | `40e23b1e781b5b537b2223383e82971dbf3962fb8d508fe0fe01a44055356b39` |
 | `reports/legacy/final_research_summary_original.md` | Legacy report | Exact summary text produced by the notebook, retained for provenance and superseded by the reviewed report. | 4086 | `0544cb058d7b73ee1172596a2ccfc5cb0b6fa58f4033235e1631dbc678b64269` |
 | `results/baseline/corrected_baseline_resolution_results.csv` | Authoritative baseline | Corrected baseline resolution-degradation results. | 493 | `05e414446108d46a92c2a36ce7b6bc2f4ef00f1a8fed75dffee5c592c2e40a3a` |
 | `results/baseline/corrected_baseline_noise_results.csv` | Authoritative baseline | Corrected baseline Gaussian-noise results. | 492 | `0dda55a4ea3a4cd7101ee8bcaf6418e547b25aa56d1725086d08f3496db95683` |

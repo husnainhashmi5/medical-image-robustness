@@ -1,27 +1,36 @@
 # Reports
 
-This directory contains narrative research-report artefacts.
+This directory contains the final academic report and supporting narrative research artefacts.
 
-## Current Summary
+## Final Academic Research Report
 
-- `final_research_summary.md`: concise final summary based on the notebook's final analysis stage. During repository review, its narrative wording was qualified to distinguish descriptive findings from statistical conclusions and to document the Grad-CAM target and selection procedure; numerical values were not changed.
+The finalized professor-facing report is available here:
 
-Numerical claims in the summary should be checked against the authoritative CSV files in `results/final/`, `results/baseline/`, `results/augmented/`, and `results/explainability/`.
+- [Final Academic Research Report (PDF)](Hafiz_Muhammad_Husnain_Shah_Final_Academic_Research_Report.pdf)
 
-The exact notebook-generated report is preserved as
-`legacy/final_research_summary_original.md`. It is retained for provenance
-and is not the current report for citation.
+This PDF is the primary formatted document for supervisor, scholarship, and academic review. It contains the verified checkpoint-derived results, robustness analysis, exploratory Grad-CAM analysis, limitations, reproducibility information, author contribution, and AI-assistance disclosure.
 
-## Later Report Placeholder
+## Supporting Research Summary
 
-A later formatted report can be placed here, for example:
+- [`final_research_summary.md`](final_research_summary.md): concise reviewed summary based on the notebook's final analysis stage.
 
-```text
-reports/REPLACE_WITH_FINAL_REPORT_DOCX_OR_PDF
-```
+Its wording was qualified during repository review to distinguish descriptive findings from statistically established conclusions and to document the Grad-CAM target and example-selection procedure. Numerical values were not changed.
 
-No DOCX or PDF report is included in the inspected artefacts.
+Numerical claims should be checked against the authoritative CSV files in:
+
+- `results/final/`
+- `results/baseline/`
+- `results/augmented/`
+- `results/explainability/`
+
+## Legacy Report
+
+The exact notebook-generated predecessor is preserved as:
+
+- [`legacy/final_research_summary_original.md`](legacy/final_research_summary_original.md)
+
+It is retained for provenance and should not be cited as the current academic report.
 
 ## Document Status
 
-The Markdown summary is a project artefact, not a peer-reviewed manuscript. It should be read with the limitations documented in `docs/LIMITATIONS.md`.
+This is an independent computational research project. It has not been peer reviewed or clinically validated and is not suitable for clinical diagnosis.

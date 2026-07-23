@@ -302,6 +302,16 @@ The reviewed narrative is [`reports/final_research_summary.md`](reports/final_re
 
 Detailed supporting documents are available in [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md), [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md), [`docs/DATASET.md`](docs/DATASET.md), [`docs/MODEL_CARD.md`](docs/MODEL_CARD.md), [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md), [`docs/TRANSPARENCY.md`](docs/TRANSPARENCY.md), and [`docs/ARTIFACT_MANIFEST.md`](docs/ARTIFACT_MANIFEST.md).
 
+## Final Academic Report
+
+The finalized professor-facing academic report is available in PDF format:
+
+- [Final Academic Research Report](reports/Hafiz_Muhammad_Husnain_Shah_Final_Academic_Research_Report.pdf)
+
+The report presents the verified checkpoint-derived results, corruption-specific robustness analysis, exploratory Grad-CAM analysis, methodological limitations, reproducibility information, author contribution, and AI-assistance disclosure.
+
+The PDF is the recommended version for supervisor, scholarship, and academic review. Numerical claims should also be checked against the authoritative CSV files under `results/`.
+
 ## Author Contribution
 
 The author executed the experimental workflow in Google Colab, trained and evaluated both models, inspected the outputs, reloaded the saved baseline checkpoint to verify final results, analysed corruption-specific errors, and prepared the project artefacts.
