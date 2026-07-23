@@ -1,0 +1,5 @@
+Corruption,Accuracy improvement (points),Specificity improvement (points)
+Low resolution,17.147435897435905,47.43589743589743
+Gaussian noise,14.262820512820518,38.034188034188034
+Gaussian blur,6.25,16.666666666666664
+Reduced contrast,9.455128205128204,25.641025641025646

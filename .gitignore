@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Temporary outputs
+tmp/
+temp/
+*.tmp
+*.log
+
+# Local data and downloaded benchmark cache
+data/
+MedMNIST/
+
+# Local model checkpoints are intentionally not tracked when Git LFS is unavailable.
+models/local/*.pth
+models/local/*.pt
+*.ckpt

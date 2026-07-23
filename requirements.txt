@@ -1,0 +1,17 @@
+# Runtime and notebook dependencies inferred from the notebook imports.
+# Only versions directly recorded in notebook output are constrained.
+torch==2.11.0
+torchvision
+medmnist==3.0.2
+numpy
+pandas
+matplotlib
+scikit-learn
+Pillow
+tqdm
+jupyter
+ipykernel
+ipython
+
+# The notebook also imports google.colab for Google Drive backup inside Colab.
+# That module is supplied by Colab and is not treated as a local dependency here.

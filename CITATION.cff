@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository or its artefacts in research, please cite it using this metadata."
+type: software
+title: "Evaluating the Robustness and Explainability of Deep-Learning Models for Pneumonia Classification Under Image Degradation"
+version: "1.0.0"
+date-released: "2026-07-23"
+authors:
+  - family-names: "Shah"
+    given-names: "Hafiz Muhammad Husnain"

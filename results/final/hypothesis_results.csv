@@ -1,0 +1,4 @@
+Hypothesis,Decision,Evidence
+H1,Supported,"Accuracy and specificity declined as resolution, noise, blur and contrast degradation increased."
+H2,Supported,Augmentation improved severe-condition accuracy by an average of 11.78 percentage points and specificity by 31.94 points.
+H3,Exploratory evidence only,"Baseline mean Grad-CAM similarity was 0.698, while augmented mean similarity was 0.815. The augmented model had higher average Grad-CAM stability than the baseline model. Only two selected images were examined, so this result is not conclusive."

@@ -1,0 +1,21 @@
+Model,Example class,Condition,True class,Prediction,Correct,Confidence,Grad-CAM cosine similarity
+Baseline model,normal,Clean,normal,normal,True,1.0,1.0000001192092896
+Baseline model,normal,Low resolution,normal,pneumonia,False,0.9833198189735413,0.5567035675048828
+Baseline model,normal,Gaussian noise,normal,pneumonia,False,0.9963118433952332,0.6895626187324524
+Baseline model,normal,Gaussian blur,normal,pneumonia,False,0.9982024431228638,0.40564003586769104
+Baseline model,normal,Reduced contrast,normal,normal,True,0.7136240601539612,0.9199567437171936
+Augmented model,normal,Clean,normal,normal,True,1.0,0.9999998807907104
+Augmented model,normal,Low resolution,normal,normal,True,0.9848939776420593,0.9249007105827332
+Augmented model,normal,Gaussian noise,normal,normal,True,0.5799437761306763,0.9545970559120178
+Augmented model,normal,Gaussian blur,normal,normal,True,0.5730577707290649,0.7133970856666565
+Augmented model,normal,Reduced contrast,normal,normal,True,0.9752327799797058,0.9522213339805603
+Baseline model,pneumonia,Clean,pneumonia,pneumonia,True,0.9998443126678467,1.0
+Baseline model,pneumonia,Low resolution,pneumonia,pneumonia,True,0.9995575547218323,0.6704755425453186
+Baseline model,pneumonia,Gaussian noise,pneumonia,pneumonia,True,0.9989427924156189,0.872493326663971
+Baseline model,pneumonia,Gaussian blur,pneumonia,pneumonia,True,0.9988695979118347,0.5899690389633179
+Baseline model,pneumonia,Reduced contrast,pneumonia,pneumonia,True,0.9997764229774475,0.8755841851234436
+Augmented model,pneumonia,Clean,pneumonia,pneumonia,True,0.9997687935829163,1.0
+Augmented model,pneumonia,Low resolution,pneumonia,pneumonia,True,0.9950445890426636,0.9356775283813477
+Augmented model,pneumonia,Gaussian noise,pneumonia,pneumonia,True,0.9948210716247559,0.44254904985427856
+Augmented model,pneumonia,Gaussian blur,pneumonia,pneumonia,True,0.9826577305793762,0.7227934002876282
+Augmented model,pneumonia,Reduced contrast,pneumonia,pneumonia,True,0.9874352216720581,0.8729462027549744

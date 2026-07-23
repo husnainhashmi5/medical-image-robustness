@@ -1,0 +1,3 @@
+# Lightweight dependencies for repository validation only.
+pandas
+nbformat

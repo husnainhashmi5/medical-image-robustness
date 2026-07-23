@@ -1,0 +1,3 @@
+Model,Mean degraded Grad-CAM similarity,Correct predictions (%)
+Augmented model,0.8148852959275246,100.0
+Baseline model,0.6975481323897839,62.5

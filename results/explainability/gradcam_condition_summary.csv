@@ -1,0 +1,9 @@
+Model,Condition,Mean Grad-CAM similarity,Correct predictions (%),Mean confidence
+Augmented model,Gaussian blur,0.7180952429771423,100.0,0.7778577506542206
+Augmented model,Gaussian noise,0.6985730528831482,100.0,0.7873824238777161
+Augmented model,Low resolution,0.9302891194820404,100.0,0.9899692833423615
+Augmented model,Reduced contrast,0.9125837683677673,100.0,0.981334000825882
+Baseline model,Gaussian blur,0.49780453741550446,50.0,0.9985360205173492
+Baseline model,Gaussian noise,0.7810279726982117,50.0,0.997627317905426
+Baseline model,Low resolution,0.6135895550251007,50.0,0.9914386868476868
+Baseline model,Reduced contrast,0.8977704644203186,100.0,0.8567002415657043
