@@ -312,7 +312,7 @@ Generative AI tools were used for coding guidance, language editing, research-pa
 
 ## Citation
 
-Please cite this repository using [`CITATION.cff`](CITATION.cff). No DOI, ORCID, institutional affiliation, email address, or final GitHub URL is recorded in this package.
+Please cite this repository using [`CITATION.cff`](CITATION.cff). No DOI, ORCID, or institutional affiliation is currently recorded in this package.
 
 ## License
 
